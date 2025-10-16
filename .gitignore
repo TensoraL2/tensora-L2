@@ -1,0 +1,39 @@
+# Sensitive data
+.env
+*.key
+jwt.txt
+/tmp/batcher_proposer_info.txt
+
+# Configuration files (may contain sensitive data)
+config/
+blockscout.env
+*.env
+!blockscout-branded.env
+!blockscout-frontend.env
+!.env.example
+
+# Runtime data
+geth-data/
+optimism/
+*.backup
+*.bak
+
+# Database files
+postgres-data/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker volumes
+volumes/
